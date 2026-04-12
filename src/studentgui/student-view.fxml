@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" fx:controller="studentgui.Controller">
+    
+    <Label text="Student Form"/>
+
+    <TextField fx:id="studentIdField" promptText="Enter Student ID"/>
+    <TextField fx:id="firstNameField" promptText="Enter First Name"/>
+    <TextField fx:id="lastNameField" promptText="Enter Last Name"/>
+    <TextField fx:id="scoreField" promptText="Enter Score"/>
+
+    <Button text="Submit" onAction="#handleSubmit"/>
+
+    <Label fx:id="statusLabel"/>
+
+</VBox>
