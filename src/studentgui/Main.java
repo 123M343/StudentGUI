@@ -24,7 +24,7 @@ public class Main extends Application {
         }
 
         FXMLLoader loader = new FXMLLoader(fxml);
-        Scene scene = new Scene(loader.load(), 400, 300);
+        Scene scene = new Scene(loader.load(), 480, 560);
         stage.setScene(scene);
         stage.setTitle("Student GUI");
         stage.show();

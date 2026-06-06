@@ -3,17 +3,33 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" fx:controller="studentgui.Controller">
-    
-    <Label text="Student Form"/>
+<VBox spacing="10" style="-fx-padding: 15;" xmlns:fx="http://javafx.com/fxml" fx:controller="studentgui.Controller">
 
-    <TextField fx:id="studentIdField" promptText="Enter Student ID"/>
-    <TextField fx:id="firstNameField" promptText="Enter First Name"/>
-    <TextField fx:id="lastNameField" promptText="Enter Last Name"/>
-    <TextField fx:id="scoreField" promptText="Enter Score"/>
+    <Label text="Student Form" style="-fx-font-weight: bold; -fx-font-size: 14;"/>
 
-    <Button text="Submit" onAction="#handleSubmit"/>
+    <TextField fx:id="studentIdField" promptText="Student ID"/>
+    <TextField fx:id="firstNameField" promptText="First Name"/>
+    <TextField fx:id="lastNameField"  promptText="Last Name"/>
+    <TextField fx:id="scoreField"     promptText="Score (0–100)"/>
+
+    <Button text="Submit" onAction="#handleSubmit" maxWidth="Infinity"/>
+    <Button text="Clear All Students" onAction="#handleClear" maxWidth="Infinity"
+            style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
 
     <Label fx:id="statusLabel"/>
+
+    <Separator/>
+
+    <Label text="All Students" style="-fx-font-weight: bold;"/>
+
+    <TableView fx:id="studentTable" prefHeight="220" maxWidth="Infinity">
+        <columns>
+            <TableColumn fx:id="colId"        text="ID"         prefWidth="80"/>
+            <TableColumn fx:id="colFirstName" text="First Name" prefWidth="110"/>
+            <TableColumn fx:id="colLastName"  text="Last Name"  prefWidth="110"/>
+            <TableColumn fx:id="colScore"     text="Score"      prefWidth="70"/>
+            <TableColumn fx:id="colGrade"     text="Grade"      prefWidth="60"/>
+        </columns>
+    </TableView>
 
 </VBox>

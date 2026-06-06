@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "StudentGUI",
+            "request": "launch",
+            "mainClass": "studentgui.Main",
+            "vmArgs": "--module-path /Users/matthewberkis/Downloads/javafx-sdk-23.0.2/lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
